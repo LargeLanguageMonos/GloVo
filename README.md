@@ -122,6 +122,7 @@ El **control** permite separar el efecto de GloVe del efecto de usar vectores m�
 ```text
 GloVo/
 ├── glove.ipynb        # Notebook principal con explicaciones y análisis
+├── glove_DEFENSA.ipynb  # Versión compacta para la defensa
 ├── pyproject.toml     # Dependencias y configuración del proyecto
 ├── uv.lock            # Versiones bloqueadas de las dependencias
 ├── .python-version    # Versión de Python utilizada
@@ -221,6 +222,7 @@ La primera ejecución descarga AG_NEWS y `glove.6B.zip` (unos 800 MB, que ocupan
 ## 📦 Entregables
 
 - **Código fuente:** [glove.ipynb](glove.ipynb).
+- **Versión compacta para la defensa:** [glove_DEFENSA.ipynb](glove_DEFENSA.ipynb).
 - **Informe de hallazgos:** README.
 
 ## 🛠️ Tecnologías utilizadas
